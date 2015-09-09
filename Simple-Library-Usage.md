@@ -33,3 +33,38 @@ to have the shape filled,
     g.fill(shapeObject);  
 
 
+The moves method is where everything happens. In this method you should have whatever changes need to be made happen. It gets called constantly. So to have a rectangle move, you would have something like this. deltaX and deltaY are variables already set in a super class. So you only have to set what they are in setup and not declare them.
+
+
+    public BSRectangle player;
+
+
+    public void setup() {
+
+		deltaX = 2;
+		deltaY = 2;
+		playerX = 100;
+		playerY = 100;
+		player = new BSRectangle(playerX, playerY, 20, 20);
+    }
+    public void moves() {
+
+		 if (upPressed) {
+		 deltaY = -5;
+		 } else if (downPressed) {
+		 deltaY = 5;
+		 } else {
+		 deltaY = 0;
+		 }
+		
+		 if (leftPressed) {
+		 deltaX = -5;
+		 } else if (rightPressed) {
+		 deltaX = 5;
+		 } else {
+		 deltaX = 0;
+		 }
+		
+		player.x += deltaX;
+		player.y += deltaY;
+	}
