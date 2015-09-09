@@ -33,7 +33,7 @@ to have the shape filled,
     g.fill(shapeObject);  
 
 
-The moves method is where everything happens. In this method you should have whatever changes need to be made happen. It gets called constantly. So to have a rectangle move, you would have something like this. deltaX and deltaY are variables already set in a super class. So you only have to set what they are in setup and not declare them.
+The moves method is where everything happens. In this method you should have whatever changes need to be made happen. It gets called constantly. So to have a rectangle move, you would have something like this. deltaX and deltaY are variables already set in a super class. So you only have to set what they are in setup and not declare them. Same with the left and right pressed and up and down pressed variables. They are set in a superclass and are true if the key is pressed down.
 
 
     public BSRectangle player;
