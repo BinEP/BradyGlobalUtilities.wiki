@@ -12,9 +12,9 @@ Parameters are Action, Movement, Direction(optional), Rectangle, String, and Tri
     public enum Movement {
         enter, exit, intersect, none;
 
-	public enum Direction {
-	    right, left, up, down, any, none;
-	}
+        public enum Direction {
+            right, left, up, down, any, none;
+        }
     }
 
     public enum State {
