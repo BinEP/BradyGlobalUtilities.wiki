@@ -4,6 +4,10 @@ Each of these have similar methods to use, but slightly different parameters and
 
 ##ShapeListenerManager
 Parameters are Action, Movement, Direction(optional), Rectangle, String, and Trigger
+Rectangle is where the action should get triggered.
+The trigger is what triggers the action.
+An example would be a soccer goal and the ball. The ball would be the trigger, and the goal would be the rectangle.
+This is because a trigger has other settings. That is the action, movement, and direction.
 
     public enum Action {
         score, death, sound;
@@ -17,6 +21,4 @@ Parameters are Action, Movement, Direction(optional), Rectangle, String, and Tri
         }
     }
 
-    public enum State {
-        entered, exited;
-    }
+####Direction
