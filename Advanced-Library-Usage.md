@@ -38,3 +38,15 @@ Ex.
 
 The object is an object that the method you want called is in. The string is the name of the method  
 Another way to use it is to have one of the methods from a listener in your class. An example would be a score trigger. You could have a score trigger from a mouse click. Or a death trigger an increase in points.
+
+
+##Library Listeners
+The library has custom listeners that have special functions in the library and are automatically called. To use them, just implement the interfaces. The list of interfaces are:
+-BSActionListener
+-BSDirectionKeyListener
+-BSFocusListener
+-BSGameListener
+-BSKeyListener
+-BSMouseListener
+-BSSoundListener
+If you want to have all the listeners, implement only BSAllListeners
