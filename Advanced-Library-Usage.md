@@ -28,3 +28,15 @@ Direction defines which way the ball has to be going to trigger the action.
 Movement is if the ball should trigger if it enters, leaves, or just touches the goal
 ####Action
 Action is what type of trigger it will be. A score, death, or sound
+
+
+##ObjectListenerManager
+This is for when you want to run a specific method when an action happens. These actions are triggered by ShapeListenerManager, mouse clicks, and window focuses.
+Parameters are String (Use constants from ObjectListenerManager), Object, and String
+The String should be from the constants defined in ObjectListenerManager
+Ex.
+    ObjectListenerManager.addAction(ObjectListenerManager.MOUSE_CLICKED, this, "mouse");
+The object is an object that the method you want called is in
+The string is the name of the method
+Another way to use it is to have one of the methods from a listener in your class.
+An example would be a score trigger. You could have a score trigger from a mouse click. Or a death trigger an increase in points.
