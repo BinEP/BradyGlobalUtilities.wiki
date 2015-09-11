@@ -53,28 +53,7 @@ If you want to have all the listeners, implement only BSAllListeners
 
 ##Example Class
 
-
-package game_actions;
-
-import java.awt.Color;
-import java.awt.Graphics2D;
-import java.awt.Rectangle;
-
-import listener_control.KeyManager;
-import listener_control.KeyManager.KEY;
-import listener_control.ObjectListenerManager;
-import listener_control.SceneManager;
-import listener_control.ShapeListenerManager;
-import listener_control.ShapeListenerManager.Action;
-import listener_control.ShapeListenerManager.Movement;
-import custom_listeners.BSGameListener;
-import events.GameEvent;
-import game_state.GameStateManager;
-import game_state.ScoreCordReference.ScoreCoords;
-import shapes.BSRectangle;
-import utility_classes.CenteredText;
-
-public class AdvancedUsage extends Game implements BSGameListener {
+    public class AdvancedUsage extends Game implements BSGameListener {
 
 	private static final long serialVersionUID = 6772560356584757192L;
 
@@ -232,4 +211,4 @@ public class AdvancedUsage extends Game implements BSGameListener {
 		System.out.println("WORKS!");
 	}
 
-}
+    }
