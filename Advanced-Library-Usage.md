@@ -3,6 +3,7 @@ Theres: ShapeListenerManager, ObjectListenerManager, and KeyManager
 Each of these have similar methods to use, but slightly different parameters and they apply to different things
 
 ##ShapeListenerManager
+To use this, you have to implement the BSGameListener interface. it ensures you have the right methods to be called when things are triggered
 Parameters are Action, Movement, Direction(optional), Rectangle, String, and Trigger
 Rectangle is where the action should get triggered.
 The trigger is what triggers the action.
@@ -26,4 +27,4 @@ Direction defines which way the ball has to be going to trigger the action.
 ####Movement
 Movement is if the ball should trigger if it enters, leaves, or just touches the goal
 ####Action
-Action is what should 
+Action is what type of trigger it will be. A score, death, or sound
