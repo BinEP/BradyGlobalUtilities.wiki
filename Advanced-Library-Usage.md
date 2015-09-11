@@ -22,3 +22,8 @@ This is because a trigger has other settings. That is the action, movement, and 
     }
 
 ####Direction
+Direction defines which way the ball has to be going to trigger the action.
+####Movement
+Movement is if the ball should trigger if it enters, leaves, or just touches the goal
+####Action
+Action is what should 
