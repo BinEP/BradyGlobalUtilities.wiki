@@ -35,7 +35,9 @@ This is for when you want to run a specific method when an action happens. These
 Parameters are String (Use constants from ObjectListenerManager), Object, and String
 The String should be from the constants defined in ObjectListenerManager
 Ex.
+
     ObjectListenerManager.addAction(ObjectListenerManager.MOUSE_CLICKED, this, "mouse");
+
 The object is an object that the method you want called is in
 The string is the name of the method
 Another way to use it is to have one of the methods from a listener in your class.
