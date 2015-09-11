@@ -220,8 +220,8 @@ public class AdvancedUsage extends Game implements BSGameListener {
 	
 	public void mouse() {
 		System.out.println("Mouse");
-//		getBackgroundMusic().changeSoundLevel(-10);
-//		getBackgroundMusic().changeLevelOverTime(5, -50);
+		//getBackgroundMusic().changeSoundLevel(-10);
+		//getBackgroundMusic().changeLevelOverTime(5, -50);
 	}
 
 	@Override
