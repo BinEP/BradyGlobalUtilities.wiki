@@ -5,18 +5,18 @@ Each of these have similar methods to use, but slightly different parameters and
 ##ShapeListenerManager
 Parameters are Action, Movement, Direction(optional), Rectangle, String, and Trigger
 
-  public enum Action {
-		score, death, sound;
-	}
+    public enum Action {
+        score, death, sound;
+    }
 
-	public enum Movement {
-		enter, exit, intersect, none;
+    public enum Movement {
+        enter, exit, intersect, none;
 
-		public enum Direction {
-			right, left, up, down, any, none;
-		}
+	public enum Direction {
+	    right, left, up, down, any, none;
 	}
-	
-	public enum State {
-		entered, exited;
-	}
+    }
+
+    public enum State {
+        entered, exited;
+    }
