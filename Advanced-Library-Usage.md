@@ -42,9 +42,11 @@ Another way to use it is to have one of the methods from a listener in your clas
 
 ##Library Listeners
 The library has custom listeners that have special functions in the library and are automatically called. To use them, just implement the interfaces. The list of interfaces are:
--BSActionListener-BSDirectionKeyListener-BSFocusListener
--BSGameListener
--BSKeyListener
--BSMouseListener
--BSSoundListener
+* -BSActionListener
+* -BSDirectionKeyListener
+* -BSFocusListener
+* -BSGameListener
+* -BSKeyListener
+* -BSMouseListener
+* -BSSoundListener
 If you want to have all the listeners, implement only BSAllListeners
